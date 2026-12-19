@@ -1,6 +1,4 @@
-# Lab_4_IL_-FIFO_PACKAGED
 
-<img width="1212" height="721" alt="image" src="https://github.com/user-attachments/assets/c8ec500c-cd0b-4672-835f-46570c9e9f7c" />
 # Lab 4 – Custom AXI-Lite IP
 
 ## Overview
@@ -23,3 +21,12 @@ I pushed five 16-bit words into the FIFO and read them back in the same order, f
 
 ### PuTTY Terminal Output
 <img width="1212" height="721" alt="Screenshot 2026-12-18 230950" src="https://github.com/user-attachments/assets/30816145-b291-4f5a-ab31-d5f9ea1cb16c" />
+
+
+### problems 
+This lab came with a mountain of issues the second I got into the task portion of the lab. Writing the needed registers. This was solved after much bashing my head, by simply following your zoom lecture line by line. 
+
+### references 
+Lab manual
+Recorded zoom lecture 
+Chatgpt 
